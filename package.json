@@ -1,6 +1,6 @@
 {
-  "name": "skrape",
-  "version": "1.0.0",
+  "name": "skrape - version 2",
+  "version": "1.0.2",
   "description": "Convert website HTML to Markdown",
   "private": true,
   "type": "module",
